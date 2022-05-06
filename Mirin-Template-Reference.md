@@ -1,4 +1,4 @@
-If you see anything that is incomplete or could be improved, feel free to click the **Green Edit button** above and make any changes you'd like.
+If you see anything that is incomplete or could be improved, feel free to click the **Edit button** above and make any changes you'd like.
 
 You are welcome to make changes.
 
@@ -13,9 +13,11 @@ Eases a mod to a specific value.
 
 The animation lasts `len` beats, and animates using the selected `ease_fn`.
 
-If `time=true` is set, then the first argument will be interpreted in seconds instead of beats.
-If `mode=true` is set, then the second argument will be interpreted as an absolute timestamp instead of a duration.
-If `plr=` is set to a number, the ease will only affect the specified player. If it is set to a table of numbers, the ease will only affect the specified players.
+* If `time=true` is set, then the first argument will be interpreted in seconds instead of beats.
+* If `mode=true` is set, then the second argument will be interpreted as an absolute timestamp instead of a duration.
+* If `plr=` is set
+  * to a number, the ease will only affect the specified player.
+  * to a table of numbers, the ease will only affect the specified players.
 
 # add
 # set
