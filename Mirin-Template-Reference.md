@@ -13,6 +13,11 @@ Eases a mod to a specific value.
 
 The animation lasts `len` beats, and animates using the selected `ease_fn`.
 
+* `beat` -- the song beat when the mod begins to apply
+* `len` -- the amount of beats before the ease is complete
+* `ease_fn` -- the animation used to approach the target value.
+* `percent` -- the target value for the given mod.
+* `mod` -- the mod to ease.
 * If `time=true` is set, then the first argument will be interpreted in seconds instead of beats.
 * If `mode=true` is set, then the second argument will be interpreted as an absolute timestamp instead of a duration.
 * If `plr=` is set
