@@ -25,12 +25,19 @@ The animation lasts `len` beats, and animates using the selected `ease_fn`.
   * to a table of numbers, the ease will only affect the specified players.
 
 # add
+Changes a mod by some amount.
 # set
+Instantly sets a mod to a given value.
 # acc
+Instantly changes a mod by a given value.
 # reset
+Sets mods back to their default value.
 # func
+Runs a function at a given time.
 # perframe
+Runs a function every frame in a range of time.
 # func_ease
+Eases a function by calling it repeatedly in a given range of time.
 # alias
 # setdefault
 # aux
