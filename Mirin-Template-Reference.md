@@ -31,12 +31,33 @@ If `plr=` is set to a number, the ease will only affect the specified player. If
 # backToSongWheel
 # max_pn
 # scx
+The x coordinate of the center of the screen, measured in game units.
+
+@see SCREEN_CENTER_X
 # scy
+The y coordinate of the center of the screen, measured in game units.
+
+@see SCREEN_CENTER_Y
 # sw
+The width of the screen, measured in game units.
+
+@see SCREEN_WIDTH
 # sh
+The height of the screen, measured in game units.
+
+@see SCREEN_HEIGHT
 # dw
+The width of the screen, measured in actual display pixels
 # dh
+The height of the screen, measured in actual display pixels
 # e
+e="end"
+
+It's obsolete and probably should be removed. (#73)
+
+
+
+================== UNDOCUMENTED THINGS =================
 # mod_buffer
 # aftsprite
 # xero
