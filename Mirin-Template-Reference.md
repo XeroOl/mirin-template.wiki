@@ -1,6 +1,7 @@
 # ease
 ```
 ease {beat, len, ease_fn, [percent, mod]+, plr=pn, mode="end"?, time=boolean?}
+```
 Eases a mod to a specific value.
 
 Eases a mod to a specific value at a specific beat in the song.
