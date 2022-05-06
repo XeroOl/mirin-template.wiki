@@ -1,4 +1,6 @@
-If you see anything that could be improved, feel free to click the green Edit button above and make any changes you'd like.
+If you see anything that is incomplete or could be improved, feel free to click the **Green Edit button** above and make any changes you'd like.
+
+You are welcome to make changes.
 
 Changes you make here will automatically update the doc website and tooling.
 (not implemented yet)
