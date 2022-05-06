@@ -1,3 +1,8 @@
+If you see anything that could be improved, feel free to click the green Edit button above and make any changes you'd like.
+
+Changes you make here will automatically update the doc website and tooling.
+(not implemented yet)
+
 # ease
 ```
 ease {beat, len, ease_fn, [percent, mod]+, ?plr=, ?mode=, ?time=}
